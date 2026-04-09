@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+env/
+venv/
+
+# Training
+output/
+outputs/
+checkpoints/
+*.pt
+*.safetensors
+*.bin
+wandb/
+runs/
+
+# Images
+*.png
+*.jpg
+*.jpeg
+
+# IDE
+.vscode/
+.idea/
